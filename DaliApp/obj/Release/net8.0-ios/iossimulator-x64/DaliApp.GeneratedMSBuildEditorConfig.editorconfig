@@ -1,0 +1,113 @@
+is_global = true
+build_property.EnableAotAnalyzer = 
+build_property.EnableSingleFileAnalyzer = 
+build_property.EnableTrimAnalyzer = false
+build_property.IncludeAllContentForSelfExtract = 
+build_property.TargetFramework = net8.0-ios
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = false
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = DaliApp
+build_property.ProjectDir = C:\Users\dhama\source\repos\DaliApp\DaliApp\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+
+[C:/Users/dhama/source/repos/DaliApp/DaliApp/App.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = DaliApp.App.xaml
+build_metadata.AdditionalFiles.TargetPath = App.xaml
+build_metadata.AdditionalFiles.RelativePath = App.xaml
+
+[C:/Users/dhama/source/repos/DaliApp/DaliApp/AppShell.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = DaliApp.AppShell.xaml
+build_metadata.AdditionalFiles.TargetPath = AppShell.xaml
+build_metadata.AdditionalFiles.RelativePath = AppShell.xaml
+
+[C:/Users/dhama/source/repos/DaliApp/DaliApp/CaptchaPopup.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = DaliApp.CaptchaPopup.xaml
+build_metadata.AdditionalFiles.TargetPath = CaptchaPopup.xaml
+build_metadata.AdditionalFiles.RelativePath = CaptchaPopup.xaml
+
+[C:/Users/dhama/source/repos/DaliApp/DaliApp/DisponibilidadRest.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = DaliApp.DisponibilidadRest.xaml
+build_metadata.AdditionalFiles.TargetPath = DisponibilidadRest.xaml
+build_metadata.AdditionalFiles.RelativePath = DisponibilidadRest.xaml
+
+[C:/Users/dhama/source/repos/DaliApp/DaliApp/DisponibilidadUsuario.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = DaliApp.DisponibilidadUsuario.xaml
+build_metadata.AdditionalFiles.TargetPath = DisponibilidadUsuario.xaml
+build_metadata.AdditionalFiles.RelativePath = DisponibilidadUsuario.xaml
+
+[C:/Users/dhama/source/repos/DaliApp/DaliApp/Login.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = DaliApp.Login.xaml
+build_metadata.AdditionalFiles.TargetPath = Login.xaml
+build_metadata.AdditionalFiles.RelativePath = Login.xaml
+
+[C:/Users/dhama/source/repos/DaliApp/DaliApp/LoginSocios.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = DaliApp.LoginSocios.xaml
+build_metadata.AdditionalFiles.TargetPath = LoginSocios.xaml
+build_metadata.AdditionalFiles.RelativePath = LoginSocios.xaml
+
+[C:/Users/dhama/source/repos/DaliApp/DaliApp/Registro.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = DaliApp.Registro.xaml
+build_metadata.AdditionalFiles.TargetPath = Registro.xaml
+build_metadata.AdditionalFiles.RelativePath = Registro.xaml
+
+[C:/Users/dhama/source/repos/DaliApp/DaliApp/ReserUsuario.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = DaliApp.ReserUsuario.xaml
+build_metadata.AdditionalFiles.TargetPath = ReserUsuario.xaml
+build_metadata.AdditionalFiles.RelativePath = ReserUsuario.xaml
+
+[C:/Users/dhama/source/repos/DaliApp/DaliApp/ReservasPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = DaliApp.ReservasPage.xaml
+build_metadata.AdditionalFiles.TargetPath = ReservasPage.xaml
+build_metadata.AdditionalFiles.RelativePath = ReservasPage.xaml
+
+[C:/Users/dhama/source/repos/DaliApp/DaliApp/ReservasPendientes.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = DaliApp.ReservasPendientes.xaml
+build_metadata.AdditionalFiles.TargetPath = ReservasPendientes.xaml
+build_metadata.AdditionalFiles.RelativePath = ReservasPendientes.xaml
+
+[C:/Users/dhama/source/repos/DaliApp/DaliApp/Resources/Styles/Colors.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = DaliApp.Resources.Styles.Colors.xaml
+build_metadata.AdditionalFiles.TargetPath = Resources\Styles\Colors.xaml
+build_metadata.AdditionalFiles.RelativePath = Resources\Styles\Colors.xaml
+
+[C:/Users/dhama/source/repos/DaliApp/DaliApp/Resources/Styles/Styles.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = DaliApp.Resources.Styles.Styles.xaml
+build_metadata.AdditionalFiles.TargetPath = Resources\Styles\Styles.xaml
+build_metadata.AdditionalFiles.RelativePath = Resources\Styles\Styles.xaml
+
+[C:/Users/dhama/source/repos/DaliApp/DaliApp/Subir_Menu.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = DaliApp.Subir_Menu.xaml
+build_metadata.AdditionalFiles.TargetPath = Subir_Menu.xaml
+build_metadata.AdditionalFiles.RelativePath = Subir_Menu.xaml
+
+[C:/Users/dhama/source/repos/DaliApp/DaliApp/Ver_Menu.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = DaliApp.Ver_Menu.xaml
+build_metadata.AdditionalFiles.TargetPath = Ver_Menu.xaml
+build_metadata.AdditionalFiles.RelativePath = Ver_Menu.xaml
+
+[C:/Users/dhama/source/repos/DaliApp/DaliApp/WelcomePage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = DaliApp.WelcomePage.xaml
+build_metadata.AdditionalFiles.TargetPath = WelcomePage.xaml
+build_metadata.AdditionalFiles.RelativePath = WelcomePage.xaml

@@ -1,0 +1,49 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="DaliApp.Registro">
+
+    <ContentPage.Content>
+        <StackLayout VerticalOptions="FillAndExpand"
+                     HorizontalOptions="FillAndExpand"
+                     Padding="20">
+
+            <Label Text="Registro"
+                   FontSize="Title"
+                   HorizontalOptions="Center"
+                   Margin="0,20,0,10"
+                   TextColor="#333333"/>
+
+            <Entry x:Name="txtUsername"
+                   Placeholder="Nombre de usuario"
+                   Margin="0,0,0,10"/>
+
+            <Entry x:Name="txtEmail"
+                   Placeholder="Correo electrónico"
+                   Margin="0,0,0,10"/>
+
+            <Entry x:Name="txtPassword"
+                   Placeholder="Contraseña"
+                   IsPassword="True"
+                   Margin="0,0,0,10"/>
+
+            <Button Text="Registrarse"
+                    Clicked="OnRegisterClicked"
+                    BackgroundColor="#007BFF"
+                    TextColor="White"
+                    CornerRadius="5"/>
+            
+            <Button Text="¿Ya tienes una cuenta? Iniciar Sesión" 
+                    Clicked="OnLoginClicked" 
+                    BackgroundColor="#FF9800" 
+                    TextColor="White"/>
+
+            <ActivityIndicator x:Name="activityIndicator"
+                               IsVisible="False"
+                               Color="#007BFF"
+                               Margin="0,20,0,0"/>
+
+        </StackLayout>
+    </ContentPage.Content>
+
+</ContentPage>

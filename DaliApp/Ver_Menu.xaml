@@ -1,0 +1,43 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="DaliApp.Ver_Menu"
+             Title="Ver Menu">
+
+    <!-- Definir la Grid para el fondo y el contenido -->
+    <Grid>
+        <!-- Imagen de fondo -->
+        <Image Source="fondo.jpg"
+               Aspect="AspectFill"
+               Opacity="0.5"
+               Grid.Row="0"
+               Grid.Column="0"
+               Grid.RowSpan="2"
+               Grid.ColumnSpan="2"/>
+
+        <!-- Contenido -->
+        <ScrollView>
+            <VerticalStackLayout>
+                <!-- Imagen en lugar de etiqueta -->
+                <Image Source="titulomenu.png"
+                       VerticalOptions="Center" 
+                       HorizontalOptions="Center" 
+                       Margin="0,20,0,20"/>
+
+                <!-- Botones con fondo transparente -->
+                <Button Text="Menu" Clicked="OnViewMenuImageClicked" Margin="0,10,0,10" BackgroundColor="Transparent" TextColor="White" FontSize="Large"/>
+                <Button Text="Especial" Clicked="OnViewSpecialsImageClicked" Margin="0,10,0,10" BackgroundColor="Transparent" TextColor="White" FontSize="Large"/>
+                <Button Text="Menu del Dia" Clicked="OnViewDailyMenuImageClicked" Margin="0,10,0,10" BackgroundColor="Transparent" TextColor="White" FontSize="Large"/>
+
+                <ScrollView x:Name="imageScrollView" IsVisible="False" Orientation="Both" Margin="0,20,0,0">
+                    <Grid>
+                        <Image x:Name="displayImage" WidthRequest="600" HeightRequest="600">
+                            <Image.GestureRecognizers>
+                                <PinchGestureRecognizer PinchUpdated="OnPinchUpdated"/>
+                            </Image.GestureRecognizers>
+                        </Image>
+                    </Grid>
+                </ScrollView>
+            </VerticalStackLayout>
+        </ScrollView>
+    </Grid>
+</ContentPage>

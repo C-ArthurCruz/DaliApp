@@ -1,0 +1,17 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script src="https://www.google.com/recaptcha/api.js?trustedtypes=true" async defer></script>
+    <script>
+        function onSubmit(token) {
+            window.location.href = "https://yourapp/captcha?token=" + token;
+        }
+    </script>
+</head>
+<body>
+    <form id="recaptcha-form">
+        <div class="g-recaptcha" data-sitekey="6Lfz3-0pAAAAACxoiAqZWomAXl9wunEZRPUHLO8v" data-callback="onSubmit"></div>
+        <input type="submit" value="Submit">
+    </form>
+</body>
+</html>

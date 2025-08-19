@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="DaliApp.Subir_Menu"
+             Title="Subir Menu">
+    <ScrollView>
+        <VerticalStackLayout>
+
+            <Label 
+                Text="Subir Imágenes del Menú"
+                VerticalOptions="Center" 
+                HorizontalOptions="Center" 
+                FontSize="Large"
+                Margin="0,20,0,20" />
+
+            <Grid>
+                <!-- Imagen de fondo para los botones -->
+                <Image Source="fondo.jpg"
+                    Aspect="AspectFill"
+                    Opacity="0.5"
+                    Grid.RowSpan="4" />
+
+                <!-- Botones con margen para separar -->
+                <VerticalStackLayout Margin="10,0,10,0">
+                    <Button Text="Seleccionar Imagen de Menu" Clicked="OnSelectMenuImageClicked" Margin="0,10,0,10"/>
+                    <Image x:Name="menuImage" WidthRequest="200" HeightRequest="200" Margin="0,10,0,10"/>
+
+                    <Button Text="Seleccionar Imagen de Especiales" Clicked="OnSelectSpecialsImageClicked" Margin="0,10,0,10"/>
+                    <Image x:Name="specialsImage" WidthRequest="200" HeightRequest="200" Margin="0,10,0,10"/>
+
+                    <Button Text="Seleccionar Imagen de Menu del Dia" Clicked="OnSelectDailyMenuImageClicked" Margin="0,10,0,10"/>
+                    <Image x:Name="dailyMenuImage" WidthRequest="200" HeightRequest="200" Margin="0,10,0,10"/>
+
+                    <Button Text="Subir Imágenes" Clicked="OnUploadImagesClicked" Margin="0,10,0,10"/>
+                </VerticalStackLayout>
+            </Grid>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

@@ -1,0 +1,213 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Blade\\source\\repos\\DaliApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7A8E5031-A0EF-4C8C-B920-1C93667B5D35}|DaliApp\\DaliApp.csproj|c:\\users\\blade\\source\\repos\\daliapp\\daliapp\\login.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A8E5031-A0EF-4C8C-B920-1C93667B5D35}|DaliApp\\DaliApp.csproj|solutionrelative:daliapp\\login.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A8E5031-A0EF-4C8C-B920-1C93667B5D35}|DaliApp\\DaliApp.csproj|c:\\users\\blade\\source\\repos\\daliapp\\daliapp\\login.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{7A8E5031-A0EF-4C8C-B920-1C93667B5D35}|DaliApp\\DaliApp.csproj|solutionrelative:daliapp\\login.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A8E5031-A0EF-4C8C-B920-1C93667B5D35}|DaliApp\\DaliApp.csproj|c:\\users\\blade\\source\\repos\\daliapp\\daliapp\\welcomepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A8E5031-A0EF-4C8C-B920-1C93667B5D35}|DaliApp\\DaliApp.csproj|solutionrelative:daliapp\\welcomepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A8E5031-A0EF-4C8C-B920-1C93667B5D35}|DaliApp\\DaliApp.csproj|c:\\users\\blade\\source\\repos\\daliapp\\daliapp\\welcomepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{7A8E5031-A0EF-4C8C-B920-1C93667B5D35}|DaliApp\\DaliApp.csproj|solutionrelative:daliapp\\welcomepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A8E5031-A0EF-4C8C-B920-1C93667B5D35}|DaliApp\\DaliApp.csproj|c:\\users\\blade\\source\\repos\\daliapp\\daliapp\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{7A8E5031-A0EF-4C8C-B920-1C93667B5D35}|DaliApp\\DaliApp.csproj|solutionrelative:daliapp\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A8E5031-A0EF-4C8C-B920-1C93667B5D35}|DaliApp\\DaliApp.csproj|c:\\users\\blade\\source\\repos\\daliapp\\daliapp\\reservaspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A8E5031-A0EF-4C8C-B920-1C93667B5D35}|DaliApp\\DaliApp.csproj|solutionrelative:daliapp\\reservaspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A8E5031-A0EF-4C8C-B920-1C93667B5D35}|DaliApp\\DaliApp.csproj|c:\\users\\blade\\source\\repos\\daliapp\\daliapp\\registro.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A8E5031-A0EF-4C8C-B920-1C93667B5D35}|DaliApp\\DaliApp.csproj|solutionrelative:daliapp\\registro.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A8E5031-A0EF-4C8C-B920-1C93667B5D35}|DaliApp\\DaliApp.csproj|c:\\users\\blade\\source\\repos\\daliapp\\daliapp\\reserva.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A8E5031-A0EF-4C8C-B920-1C93667B5D35}|DaliApp\\DaliApp.csproj|solutionrelative:daliapp\\reserva.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A8E5031-A0EF-4C8C-B920-1C93667B5D35}|DaliApp\\DaliApp.csproj|c:\\users\\blade\\source\\repos\\daliapp\\daliapp\\reservaspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{7A8E5031-A0EF-4C8C-B920-1C93667B5D35}|DaliApp\\DaliApp.csproj|solutionrelative:daliapp\\reservaspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A8E5031-A0EF-4C8C-B920-1C93667B5D35}|DaliApp\\DaliApp.csproj|c:\\users\\blade\\source\\repos\\daliapp\\daliapp\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A8E5031-A0EF-4C8C-B920-1C93667B5D35}|DaliApp\\DaliApp.csproj|solutionrelative:daliapp\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A8E5031-A0EF-4C8C-B920-1C93667B5D35}|DaliApp\\DaliApp.csproj|c:\\users\\blade\\source\\repos\\daliapp\\daliapp\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{7A8E5031-A0EF-4C8C-B920-1C93667B5D35}|DaliApp\\DaliApp.csproj|solutionrelative:daliapp\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A8E5031-A0EF-4C8C-B920-1C93667B5D35}|DaliApp\\DaliApp.csproj|c:\\users\\blade\\source\\repos\\daliapp\\daliapp\\registro.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{7A8E5031-A0EF-4C8C-B920-1C93667B5D35}|DaliApp\\DaliApp.csproj|solutionrelative:daliapp\\registro.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ReservasPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Blade\\source\\repos\\DaliApp\\DaliApp\\ReservasPage.xaml.cs",
+              "RelativeDocumentMoniker": "DaliApp\\ReservasPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Blade\\source\\repos\\DaliApp\\DaliApp\\ReservasPage.xaml.cs",
+              "RelativeToolTip": "DaliApp\\ReservasPage.xaml.cs",
+              "ViewState": "AQIAABcAAAAAAAAAAAAgwBkAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-25T17:20:41.589Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Login.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Blade\\source\\repos\\DaliApp\\DaliApp\\Login.xaml.cs",
+              "RelativeDocumentMoniker": "DaliApp\\Login.xaml.cs",
+              "ToolTip": "C:\\Users\\Blade\\source\\repos\\DaliApp\\DaliApp\\Login.xaml.cs",
+              "RelativeToolTip": "DaliApp\\Login.xaml.cs",
+              "ViewState": "AQIAAEIAAAAAAAAAAAAYwEkAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-02-24T00:07:06.245Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Login.xaml",
+              "DocumentMoniker": "C:\\Users\\Blade\\source\\repos\\DaliApp\\DaliApp\\Login.xaml",
+              "RelativeDocumentMoniker": "DaliApp\\Login.xaml",
+              "ToolTip": "C:\\Users\\Blade\\source\\repos\\DaliApp\\DaliApp\\Login.xaml",
+              "RelativeToolTip": "DaliApp\\Login.xaml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAABDAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-02-24T00:06:56.35Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "WelcomePage.xaml",
+              "DocumentMoniker": "C:\\Users\\Blade\\source\\repos\\DaliApp\\DaliApp\\WelcomePage.xaml",
+              "RelativeDocumentMoniker": "DaliApp\\WelcomePage.xaml",
+              "ToolTip": "C:\\Users\\Blade\\source\\repos\\DaliApp\\DaliApp\\WelcomePage.xaml",
+              "RelativeToolTip": "DaliApp\\WelcomePage.xaml",
+              "ViewState": "AQIAAAQAAAAAAAAAAAApwBAAAAAZAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-02-24T00:01:47.57Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\Blade\\source\\repos\\DaliApp\\DaliApp\\App.xaml",
+              "RelativeDocumentMoniker": "DaliApp\\App.xaml",
+              "ToolTip": "C:\\Users\\Blade\\source\\repos\\DaliApp\\DaliApp\\App.xaml",
+              "RelativeToolTip": "DaliApp\\App.xaml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-03-24T16:50:05.353Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "WelcomePage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Blade\\source\\repos\\DaliApp\\DaliApp\\WelcomePage.xaml.cs",
+              "RelativeDocumentMoniker": "DaliApp\\WelcomePage.xaml.cs",
+              "ToolTip": "C:\\Users\\Blade\\source\\repos\\DaliApp\\DaliApp\\WelcomePage.xaml.cs",
+              "RelativeToolTip": "DaliApp\\WelcomePage.xaml.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAIAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-02-24T00:03:13.775Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Registro.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Blade\\source\\repos\\DaliApp\\DaliApp\\Registro.xaml.cs",
+              "RelativeDocumentMoniker": "DaliApp\\Registro.xaml.cs",
+              "ToolTip": "C:\\Users\\Blade\\source\\repos\\DaliApp\\DaliApp\\Registro.xaml.cs",
+              "RelativeToolTip": "DaliApp\\Registro.xaml.cs",
+              "ViewState": "AQIAAAsAAAAAAAAAAAAEwDAAAAA1AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-02-22T17:06:46.38Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Reserva.cs",
+              "DocumentMoniker": "C:\\Users\\Blade\\source\\repos\\DaliApp\\DaliApp\\Reserva.cs",
+              "RelativeDocumentMoniker": "DaliApp\\Reserva.cs",
+              "ToolTip": "C:\\Users\\Blade\\source\\repos\\DaliApp\\DaliApp\\Reserva.cs",
+              "RelativeToolTip": "DaliApp\\Reserva.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-25T17:09:22.485Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ReservasPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Blade\\source\\repos\\DaliApp\\DaliApp\\ReservasPage.xaml",
+              "RelativeDocumentMoniker": "DaliApp\\ReservasPage.xaml",
+              "ToolTip": "C:\\Users\\Blade\\source\\repos\\DaliApp\\DaliApp\\ReservasPage.xaml",
+              "RelativeToolTip": "DaliApp\\ReservasPage.xaml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAfAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-03-25T17:15:34.335Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AppShell.xaml",
+              "DocumentMoniker": "C:\\Users\\Blade\\source\\repos\\DaliApp\\DaliApp\\AppShell.xaml",
+              "RelativeDocumentMoniker": "DaliApp\\AppShell.xaml",
+              "ToolTip": "C:\\Users\\Blade\\source\\repos\\DaliApp\\DaliApp\\AppShell.xaml",
+              "RelativeToolTip": "DaliApp\\AppShell.xaml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAyAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-02-25T21:43:46.678Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MauiProgram.cs",
+              "DocumentMoniker": "C:\\Users\\Blade\\source\\repos\\DaliApp\\DaliApp\\MauiProgram.cs",
+              "RelativeDocumentMoniker": "DaliApp\\MauiProgram.cs",
+              "ToolTip": "C:\\Users\\Blade\\source\\repos\\DaliApp\\DaliApp\\MauiProgram.cs",
+              "RelativeToolTip": "DaliApp\\MauiProgram.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-23T22:44:56.761Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Registro.xaml",
+              "DocumentMoniker": "C:\\Users\\Blade\\source\\repos\\DaliApp\\DaliApp\\Registro.xaml",
+              "RelativeDocumentMoniker": "DaliApp\\Registro.xaml",
+              "ToolTip": "C:\\Users\\Blade\\source\\repos\\DaliApp\\DaliApp\\Registro.xaml",
+              "RelativeToolTip": "DaliApp\\Registro.xaml",
+              "ViewState": "AQIAAAkAAAAAAAAAAIBZwCIAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-02-22T17:05:14.662Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

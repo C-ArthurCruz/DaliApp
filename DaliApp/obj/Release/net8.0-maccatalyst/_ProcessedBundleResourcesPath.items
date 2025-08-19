@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <BundleResource Include="C:\Users\dhama\source\repos\DaliApp\DaliApp\obj\Release\net8.0-maccatalyst\resizetizer\r\dotnet_bot.png" />
+    <BundleResource Include="C:\Users\dhama\source\repos\DaliApp\DaliApp\obj\Release\net8.0-maccatalyst\resizetizer\r\dotnet_bot@2x.png" />
+    <BundleResource Include="C:\Users\dhama\source\repos\DaliApp\DaliApp\obj\Release\net8.0-maccatalyst\resizetizer\r\dotnet_bot@3x.png" />
+    <BundleResource Include="C:\Users\dhama\source\repos\DaliApp\DaliApp\obj\Release\net8.0-maccatalyst\resizetizer\r\Resources\applogo.png" />
+    <BundleResource Include="C:\Users\dhama\source\repos\DaliApp\DaliApp\obj\Release\net8.0-maccatalyst\resizetizer\r\Resources\cat1.jpg" />
+    <BundleResource Include="C:\Users\dhama\source\repos\DaliApp\DaliApp\obj\Release\net8.0-maccatalyst\resizetizer\r\Resources\cat2.jpg" />
+    <BundleResource Include="C:\Users\dhama\source\repos\DaliApp\DaliApp\obj\Release\net8.0-maccatalyst\resizetizer\r\Resources\cat3.jpg" />
+    <BundleResource Include="C:\Users\dhama\source\repos\DaliApp\DaliApp\obj\Release\net8.0-maccatalyst\resizetizer\r\Resources\correo.png" />
+    <BundleResource Include="C:\Users\dhama\source\repos\DaliApp\DaliApp\obj\Release\net8.0-maccatalyst\resizetizer\r\Resources\dog1.jpg" />
+    <BundleResource Include="C:\Users\dhama\source\repos\DaliApp\DaliApp\obj\Release\net8.0-maccatalyst\resizetizer\r\Resources\dog2.jpg" />
+    <BundleResource Include="C:\Users\dhama\source\repos\DaliApp\DaliApp\obj\Release\net8.0-maccatalyst\resizetizer\r\Resources\dog3.jpg" />
+    <BundleResource Include="C:\Users\dhama\source\repos\DaliApp\DaliApp\obj\Release\net8.0-maccatalyst\resizetizer\r\Resources\fondo.jpg" />
+    <BundleResource Include="C:\Users\dhama\source\repos\DaliApp\DaliApp\obj\Release\net8.0-maccatalyst\resizetizer\r\Resources\fondocap.jpg" />
+    <BundleResource Include="C:\Users\dhama\source\repos\DaliApp\DaliApp\obj\Release\net8.0-maccatalyst\resizetizer\r\Resources\food.jpg" />
+    <BundleResource Include="C:\Users\dhama\source\repos\DaliApp\DaliApp\obj\Release\net8.0-maccatalyst\resizetizer\r\Resources\menucam.png" />
+    <BundleResource Include="C:\Users\dhama\source\repos\DaliApp\DaliApp\obj\Release\net8.0-maccatalyst\resizetizer\r\Resources\menusos.png" />
+    <BundleResource Include="C:\Users\dhama\source\repos\DaliApp\DaliApp\obj\Release\net8.0-maccatalyst\resizetizer\r\Resources\menusus.png" />
+    <BundleResource Include="C:\Users\dhama\source\repos\DaliApp\DaliApp\obj\Release\net8.0-maccatalyst\resizetizer\r\Resources\mesasus.png" />
+    <BundleResource Include="C:\Users\dhama\source\repos\DaliApp\DaliApp\obj\Release\net8.0-maccatalyst\resizetizer\r\Resources\password.png" />
+    <BundleResource Include="C:\Users\dhama\source\repos\DaliApp\DaliApp\obj\Release\net8.0-maccatalyst\resizetizer\r\Resources\piso.png" />
+    <BundleResource Include="C:\Users\dhama\source\repos\DaliApp\DaliApp\obj\Release\net8.0-maccatalyst\resizetizer\r\Resources\registo.jpg" />
+    <BundleResource Include="C:\Users\dhama\source\repos\DaliApp\DaliApp\obj\Release\net8.0-maccatalyst\resizetizer\r\Resources\reservacionsus.png" />
+    <BundleResource Include="C:\Users\dhama\source\repos\DaliApp\DaliApp\obj\Release\net8.0-maccatalyst\resizetizer\r\Resources\reservacionus.png" />
+    <BundleResource Include="C:\Users\dhama\source\repos\DaliApp\DaliApp\obj\Release\net8.0-maccatalyst\resizetizer\r\Resources\restaurante.jpg" />
+    <BundleResource Include="C:\Users\dhama\source\repos\DaliApp\DaliApp\obj\Release\net8.0-maccatalyst\resizetizer\r\Resources\titulomenu.png" />
+    <BundleResource Include="obj\Release\net8.0-maccatalyst\resizetizer\f\OpenSans-Regular.ttf" />
+    <BundleResource Include="obj\Release\net8.0-maccatalyst\resizetizer\f\OpenSans-Semibold.ttf" />
+  </ItemGroup>
+</Project>

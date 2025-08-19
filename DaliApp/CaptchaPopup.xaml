@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="DaliApp.CaptchaPopup"
+             Title="CaptchaPopup">
+    <ContentPage.Content>
+        <Grid>
+            <!-- Imagen de fondo -->
+            <Image Source="fondocap.jpg"
+                   Aspect="AspectFill"
+                   Opacity="0.3"
+                   HorizontalOptions="FillAndExpand"
+                   VerticalOptions="FillAndExpand"/>
+
+            <VerticalStackLayout Padding="10" Spacing="10"
+                                 HorizontalOptions="FillAndExpand"
+                                 VerticalOptions="CenterAndExpand">
+                <Label Text="Seleccione todas las imágenes de gatos:" TextColor="Moccasin"/>
+                <Grid x:Name="CaptchaGrid"
+                      Margin="0,10,0,0">
+                    <!-- Ajusta las definiciones de filas y columnas según sea necesario -->
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="*" />
+                    </Grid.ColumnDefinitions>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="*" />
+                        <RowDefinition Height="*" />
+                        <RowDefinition Height="*" />
+                    </Grid.RowDefinitions>
+                </Grid>
+                <Button Text="Verificar CAPTCHA" Clicked="OnVerifyCaptchaClicked" BackgroundColor="#007BFF" TextColor="White"/>
+            </VerticalStackLayout>
+        </Grid>
+    </ContentPage.Content>
+</ContentPage>

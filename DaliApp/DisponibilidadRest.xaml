@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="DaliApp.DisponibilidadRest"
+             Title="DisponibilidadRest">
+
+    <AbsoluteLayout>
+        <!-- Imagen de fondo -->
+        <Image Source="piso.png"
+               AbsoluteLayout.LayoutBounds="0,0,1,1"
+               AbsoluteLayout.LayoutFlags="All"
+               Aspect="AspectFill"/>
+
+        <Label x:Name="SelectedTableLabel" 
+               FontSize="24" 
+               HorizontalOptions="Center" 
+               TextColor="Black" 
+               AbsoluteLayout.LayoutBounds="0.5,0.01,-1,-1"
+               AbsoluteLayout.LayoutFlags="PositionProportional"
+               />
+
+        <Label Text="Seleccionar Fecha:" 
+               Margin="0,0,0,5" 
+               TextColor="White"
+               HorizontalOptions="Center"
+               AbsoluteLayout.LayoutBounds="0.5, 0.01,-1,-1"
+               AbsoluteLayout.LayoutFlags="PositionProportional" 
+               FontSize="30"
+               FontAttributes="Bold"/>
+        
+        <DatePicker x:Name="datePicker" Date="{Binding selectedDate}" Format="D" Margin="0,0,0,15"
+                    AbsoluteLayout.LayoutBounds="0.5,0.05,-1,-1"
+                    AbsoluteLayout.LayoutFlags="PositionProportional" 
+                    FontSize="25"
+                    FontAttributes="Bold"/>
+
+        <Button Text="Liberar" HorizontalOptions="Center" 
+                Clicked="OnLiberarButtonClicked" 
+                AbsoluteLayout.LayoutBounds="0.5,0.14,-1,-1"
+                AbsoluteLayout.LayoutFlags="PositionProportional"
+                />
+
+        <!-- Imagen que ocupará todo el AbsoluteLayout -->
+        <Image Source="restaurante.jpg"
+               AbsoluteLayout.LayoutBounds="0,0,1,1.19"
+               AbsoluteLayout.LayoutFlags="All"
+               Aspect="AspectFill"
+               HeightRequest="550" WidthRequest="350"/>
+
+        <!-- Botón posicionado por coordenadas -->
+        <Button Text="uno"
+                AbsoluteLayout.LayoutBounds="0.235,0.42,-1,-1"
+                AbsoluteLayout.LayoutFlags="PositionProportional"
+                BackgroundColor="Transparent" TextColor="Transparent"
+                WidthRequest="85" HeightRequest="85"
+                Clicked="OnButtonClicked"/>
+
+        <Button Text="dos"
+                AbsoluteLayout.LayoutBounds="0.8,0.42,-1,-1"
+                AbsoluteLayout.LayoutFlags="PositionProportional"
+                BackgroundColor="Transparent" TextColor="Transparent"
+                WidthRequest="85" HeightRequest="85"
+                Clicked="OnButtonClicked"/>
+
+        <Button Text="tres"
+                AbsoluteLayout.LayoutBounds="0.235,0.605,-1,-1"
+                AbsoluteLayout.LayoutFlags="PositionProportional"
+                BackgroundColor="Transparent" TextColor="Transparent"
+                WidthRequest="85" HeightRequest="85"
+                Clicked="OnButtonClicked"/>
+
+        <Button Text="cuatro"
+                AbsoluteLayout.LayoutBounds="0.8,0.605,-1,-1"
+                AbsoluteLayout.LayoutFlags="PositionProportional"
+                BackgroundColor="Transparent" TextColor="Transparent"
+                WidthRequest="85" HeightRequest="85"
+                Clicked="OnButtonClicked"/>
+
+        <Button Text="cinco"
+                AbsoluteLayout.LayoutBounds="0.235,0.785,-1,-1"
+                AbsoluteLayout.LayoutFlags="PositionProportional"
+                BackgroundColor="Transparent" TextColor="Transparent"
+                WidthRequest="85" HeightRequest="85"
+                Clicked="OnButtonClicked"/>
+
+        <Button Text="seis"
+                AbsoluteLayout.LayoutBounds="0.8,0.785,-1,-1"
+                AbsoluteLayout.LayoutFlags="PositionProportional"
+                BackgroundColor="Transparent" TextColor="Transparent"
+                WidthRequest="85" HeightRequest="85"
+                Clicked="OnButtonClicked"/>
+
+        <Button Text="siete"
+                AbsoluteLayout.LayoutBounds="0.235,0.965,-1,-1"
+                AbsoluteLayout.LayoutFlags="PositionProportional"
+                BackgroundColor="Transparent" TextColor="Transparent"
+                WidthRequest="85" HeightRequest="85"
+                Clicked="OnButtonClicked"/>
+
+        <Button Text="ocho"
+                AbsoluteLayout.LayoutBounds="0.8,0.965,-1,-1"
+                AbsoluteLayout.LayoutFlags="PositionProportional"
+                BackgroundColor="Transparent" TextColor="Transparent"
+                WidthRequest="85" HeightRequest="85"
+                Clicked="OnButtonClicked"/>
+
+    </AbsoluteLayout>
+
+</ContentPage>
+

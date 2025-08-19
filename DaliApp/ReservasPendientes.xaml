@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="DaliApp.ReservasPendientes"
+             Title="ReservasPendientes">
+    <!-- Utilizamos un Grid para superponer la imagen de fondo y los controles -->
+    <Grid>
+        <!-- Imagen de fondo -->
+        <Image Source="fondo.jpg" Aspect="AspectFill" />
+
+        <!-- Contenido de la página superpuesto sobre la imagen de fondo -->
+        <StackLayout>
+            
+            <Entry x:Name="userNameEntry" Placeholder="Ingrese nombre de usuario" Margin="10"/>
+            <Button Text="Cargar Reservas" Clicked="OnLoadReservasClicked" Margin="10"/>
+            <ListView x:Name="listView" HasUnevenRows="True" ItemSelected="OnReservaSelected">
+                <ListView.ItemTemplate>
+                    <DataTemplate>
+                        <ViewCell>
+                            <StackLayout Padding="10">
+                                <Label Text="Fecha de reserva:"/>
+                                <Label Text="{Binding Dia}" FontAttributes="Bold" />
+                                <Label Text="Hora de reserva:"/>
+                                <Label Text="{Binding Hora}" />
+                                <Label Text="No. de mesas:"/>
+                                <Label Text="{Binding NumeroDeMesa}" />
+                                <Label Text="No. de lugares:"/>
+                                <Label Text="{Binding NumeroDeLugares}" />
+                            </StackLayout>
+                        </ViewCell>
+                    </DataTemplate>
+                </ListView.ItemTemplate>
+            </ListView>
+            <Button x:Name="btnAceptar" Text="Aceptar" Clicked="OnAceptarClicked" Margin="10" IsEnabled="False"/>
+        </StackLayout>
+    </Grid>
+</ContentPage>

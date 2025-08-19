@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="DaliApp.DisponibilidadUsuario"
+             Title="DisponibilidadUsuario">
+    <AbsoluteLayout>
+        <!-- Imagen de fondo -->
+        <Image Source="piso.png"
+               AbsoluteLayout.LayoutBounds="0,0,1,1"
+               AbsoluteLayout.LayoutFlags="All"
+               Aspect="AspectFill"/>
+
+
+        <!-- Seleccionar Fecha -->
+        <Label Text="Seleccionar Fecha:" 
+               HorizontalOptions="Center"
+               AbsoluteLayout.LayoutBounds="0.5, 0.01,-1,-1"
+               AbsoluteLayout.LayoutFlags="PositionProportional" 
+               FontSize="30"
+               FontAttributes="Bold"/>
+        <!-- DatePicker para seleccionar la fecha -->
+        <DatePicker x:Name="FechaPicker"
+                    AbsoluteLayout.LayoutBounds="0.5,0.05,-1,-1"
+                    AbsoluteLayout.LayoutFlags="PositionProportional" 
+                    FontSize="30"
+                    FontAttributes="Bold" />
+
+        <!-- Botón para ver disponibilidad -->
+        <Button Text="Ver Disponibilidad" 
+                HorizontalOptions="Center"
+                AbsoluteLayout.LayoutBounds="0.5,0.15,-1,-1"
+        AbsoluteLayout.LayoutFlags="PositionProportional"
+                Clicked="OnVerDisponibilidadClicked" />
+
+        <Image Source="restaurante.jpg"
+               AbsoluteLayout.LayoutBounds="0,0,1,1.19"
+               AbsoluteLayout.LayoutFlags="All"
+               Aspect="AspectFill"
+               HeightRequest="550" WidthRequest="350"/>
+
+        <!-- Botones para las mesas -->
+        <Button x:Name="ButtonMesa1" Text="Mesa 1"
+                AbsoluteLayout.LayoutBounds="0.222,0.42,85,85"
+                AbsoluteLayout.LayoutFlags="PositionProportional"
+                CornerRadius="45"
+                BackgroundColor="Red"
+                TextColor="White"
+                IsVisible="False" />
+        <Button x:Name="ButtonMesa2" Text="Mesa 2"
+                AbsoluteLayout.LayoutBounds="0.785,0.42,85,85"
+                AbsoluteLayout.LayoutFlags="PositionProportional"
+                CornerRadius="45"
+                BackgroundColor="Red"
+                TextColor="White"
+                IsVisible="False" />
+        <Button x:Name="ButtonMesa3" Text="Mesa 3"
+                AbsoluteLayout.LayoutBounds="0.222,0.605,85,85"
+                AbsoluteLayout.LayoutFlags="PositionProportional"
+                CornerRadius="45"
+                BackgroundColor="Red"
+                TextColor="White"
+                IsVisible="False" />
+        <Button x:Name="ButtonMesa4" Text="Mesa 4"
+                AbsoluteLayout.LayoutBounds="0.785,0.605,85,85"
+                AbsoluteLayout.LayoutFlags="PositionProportional"
+                CornerRadius="45"
+                BackgroundColor="Red"
+                TextColor="White"
+                IsVisible="False" />
+        <Button x:Name="ButtonMesa5" Text="Mesa 5"
+                AbsoluteLayout.LayoutBounds="0.222,0.785,85,85"
+                AbsoluteLayout.LayoutFlags="PositionProportional"
+                CornerRadius="45"
+                BackgroundColor="Red"
+                TextColor="White"
+                IsVisible="False" />
+        <Button x:Name="ButtonMesa6" Text="Mesa 6"
+                AbsoluteLayout.LayoutBounds="0.785,0.785,85,85"
+                AbsoluteLayout.LayoutFlags="PositionProportional"
+                CornerRadius="45"
+                BackgroundColor="Red"
+                TextColor="White"
+                IsVisible="False" />
+        <Button x:Name="ButtonMesa7" Text="Mesa 7"
+                AbsoluteLayout.LayoutBounds="0.222,0.965,85,85"
+                AbsoluteLayout.LayoutFlags="PositionProportional"
+                CornerRadius="45"
+                BackgroundColor="Red"
+                TextColor="White"
+                IsVisible="False" />
+        <Button x:Name="ButtonMesa8" Text="Mesa 8"
+                AbsoluteLayout.LayoutBounds="0.785,0.965,85,85"
+                AbsoluteLayout.LayoutFlags="PositionProportional"
+                CornerRadius="45"
+                BackgroundColor="Red"
+                TextColor="White"
+                IsVisible="False" />
+    </AbsoluteLayout>
+</ContentPage>
+
+
+
